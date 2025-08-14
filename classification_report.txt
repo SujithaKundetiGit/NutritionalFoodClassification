@@ -1,0 +1,19 @@
+Target: Food_Name
+Best model: Support Vector Machine
+
+              precision    recall  f1-score   support
+
+       Apple       0.98      0.99      0.99       297
+      Banana       0.99      0.98      0.99       239
+      Burger       0.99      0.99      0.99       988
+       Donut       1.00      1.00      1.00       893
+   Ice Cream       1.00      1.00      1.00       594
+       Pasta       0.99      0.99      0.99       795
+       Pizza       0.99      0.99      0.99      1183
+       Salad       1.00      0.99      1.00       199
+       Steak       1.00      1.00      1.00       398
+       Sushi       1.00      1.00      1.00       692
+
+    accuracy                           0.99      6278
+   macro avg       0.99      0.99      0.99      6278
+weighted avg       0.99      0.99      0.99      6278
